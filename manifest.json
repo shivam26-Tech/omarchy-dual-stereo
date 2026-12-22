@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "shivam.dual-stereo",
+  "name": "Dual Stereo",
+  "version": "1.0.0",
+  "author": "shivam26-Tech",
+  "license": "MIT",
+  "description": "Split left and right stereo channels across two Bluetooth speakers",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Dual Stereo",
+    "description": "Play left audio on the left speaker and right audio on the right speaker across two connected Bluetooth speakers",
+    "category": "Audio",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
